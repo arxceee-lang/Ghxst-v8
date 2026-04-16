@@ -1,0 +1,3291 @@
+--[[ THE BEST SCRIPT OF 2020-2026 COPYRIGHT CLAIM GHXST 2026]]
+
+local Xs = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Title = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local UIGradient = Instance.new("UIGradient")
+local UICorner = Instance.new("UICorner")
+local Background = Instance.new("Frame")
+local UICorner_2 = Instance.new("UICorner")
+local BackgroundCustom = Instance.new("ImageLabel")
+local UICorner_3 = Instance.new("UICorner")
+local TabButtonsFrame = Instance.new("ScrollingFrame")
+local Tab2Button = Instance.new("TextButton")
+local UICorner_4 = Instance.new("UICorner")
+local Tab3Button = Instance.new("TextButton")
+local UICorner_5 = Instance.new("UICorner")
+local Tab4Button = Instance.new("TextButton")
+local UICorner_6 = Instance.new("UICorner")
+local Tab5Button = Instance.new("TextButton")
+local UICorner_7 = Instance.new("UICorner")
+local Tab6Button = Instance.new("TextButton")
+local UICorner_8 = Instance.new("UICorner")
+local Tab7Button = Instance.new("TextButton")
+local UICorner_9 = Instance.new("UICorner")
+local Tab8Button = Instance.new("TextButton")
+local UICorner_10 = Instance.new("UICorner")
+local Tab9Button = Instance.new("TextButton")
+local UICorner_11 = Instance.new("UICorner")
+local Tab10Button = Instance.new("TextButton")
+local UICorner_12 = Instance.new("UICorner")
+local Tab11Button = Instance.new("TextButton")
+local UICorner_13 = Instance.new("UICorner")
+local Tab1Button = Instance.new("TextButton")
+local UICorner_14 = Instance.new("UICorner")
+local Tab5Content = Instance.new("Frame")
+local Sec = Instance.new("TextLabel")
+local ButtonsHolder = Instance.new("ScrollingFrame")
+local Buttons = Instance.new("Folder")
+local Tbaohub = Instance.new("TextButton")
+local UICorner_15 = Instance.new("UICorner")
+local FELIPEHub = Instance.new("TextButton")
+local UICorner_16 = Instance.new("UICorner")
+local UntitledArsenalScript = Instance.new("TextButton")
+local UICorner_17 = Instance.new("UICorner")
+local UIListLayout = Instance.new("UIListLayout")
+local Tab4Content = Instance.new("Frame")
+local Sec_2 = Instance.new("TextLabel")
+local ButtonsHolder_2 = Instance.new("ScrollingFrame")
+local Buttons_2 = Instance.new("Folder")
+local MinGamingHub = Instance.new("TextButton")
+local UICorner_18 = Instance.new("UICorner")
+local SpeedHubX = Instance.new("TextButton")
+local UICorner_19 = Instance.new("UICorner")
+local MatsuneHubV1 = Instance.new("TextButton")
+local UICorner_20 = Instance.new("UICorner")
+local RedzHub = Instance.new("TextButton")
+local UICorner_21 = Instance.new("UICorner")
+local UIListLayout_2 = Instance.new("UIListLayout")
+local Tab3Content = Instance.new("Frame")
+local Sec_3 = Instance.new("TextLabel")
+local UICorner_22 = Instance.new("UICorner")
+local ButtonsHolder_3 = Instance.new("ScrollingFrame")
+local Buttons_3 = Instance.new("Folder")
+local BackFlip = Instance.new("TextButton")
+local UICorner_23 = Instance.new("UICorner")
+local ZombieRun = Instance.new("TextButton")
+local UICorner_24 = Instance.new("UICorner")
+local SystemBroken = Instance.new("TextButton")
+local UICorner_25 = Instance.new("UICorner")
+local UIListLayout_3 = Instance.new("UIListLayout")
+local AFEM = Instance.new("TextButton")
+local UICorner_26 = Instance.new("UICorner")
+local Tab2Content = Instance.new("Frame")
+local Sec_4 = Instance.new("TextLabel")
+local UICorner_27 = Instance.new("UICorner")
+local ButtonsHolder_4 = Instance.new("ScrollingFrame")
+local Buttons_4 = Instance.new("Folder")
+local InfiniteYield = Instance.new("TextButton")
+local UICorner_28 = Instance.new("UICorner")
+local UIListLayout_4 = Instance.new("UIListLayout")
+local Tab6Content = Instance.new("Frame")
+local Sec_5 = Instance.new("TextLabel")
+local ButtonsHolder_5 = Instance.new("ScrollingFrame")
+local Buttons_5 = Instance.new("Folder")
+local YabujinHub = Instance.new("TextButton")
+local UICorner_29 = Instance.new("UICorner")
+local NullzenHub = Instance.new("TextButton")
+local UICorner_30 = Instance.new("UICorner")
+local Z3USHub = Instance.new("TextButton")
+local UICorner_31 = Instance.new("UICorner")
+local UIListLayout_5 = Instance.new("UIListLayout")
+local FlowRivals = Instance.new("TextButton")
+local UICorner_32 = Instance.new("UICorner")
+local Tab7Content = Instance.new("Frame")
+local Sec_6 = Instance.new("TextLabel")
+local ButtonsHolder_6 = Instance.new("ScrollingFrame")
+local Buttons_6 = Instance.new("Folder")
+local FESpyDrone = Instance.new("TextButton")
+local UICorner_33 = Instance.new("UICorner")
+local FreeCam = Instance.new("TextButton")
+local UICorner_34 = Instance.new("UICorner")
+local UIListLayout_6 = Instance.new("UIListLayout")
+local FeBtools = Instance.new("TextButton")
+local UICorner_35 = Instance.new("UICorner")
+local Sirius = Instance.new("TextButton")
+local UICorner_36 = Instance.new("UICorner")
+local Tab8Content = Instance.new("Frame")
+local Sec_7 = Instance.new("TextLabel")
+local ButtonsHolder_7 = Instance.new("ScrollingFrame")
+local Buttons_7 = Instance.new("Folder")
+local TBOJujutsuShenanigans = Instance.new("TextButton")
+local UICorner_37 = Instance.new("UICorner")
+local ImpHubX = Instance.new("TextButton")
+local UICorner_38 = Instance.new("UICorner")
+local UIListLayout_7 = Instance.new("UIListLayout")
+local Tab9Content = Instance.new("Frame")
+local Sec_8 = Instance.new("TextLabel")
+local ButtonsHolder_8 = Instance.new("ScrollingFrame")
+local Buttons_8 = Instance.new("Folder")
+local RageSploit = Instance.new("TextButton")
+local UICorner_39 = Instance.new("UICorner")
+local Adoptmescript = Instance.new("TextButton")
+local UICorner_40 = Instance.new("UICorner")
+local UIListLayout_8 = Instance.new("UIListLayout")
+local Tab10Content = Instance.new("Frame")
+local Sec_9 = Instance.new("TextLabel")
+local ButtonsHolder_9 = Instance.new("ScrollingFrame")
+local Buttons_9 = Instance.new("Folder")
+local StreeHub = Instance.new("TextButton")
+local UICorner_41 = Instance.new("UICorner")
+local PoopHub = Instance.new("TextButton")
+local UICorner_42 = Instance.new("UICorner")
+local UIListLayout_9 = Instance.new("UIListLayout")
+local Tab11Content = Instance.new("Frame")
+local Sec_10 = Instance.new("TextLabel")
+local ButtonsHolder_10 = Instance.new("ScrollingFrame")
+local Buttons_10 = Instance.new("Folder")
+local Voidware = Instance.new("TextButton")
+local UICorner_43 = Instance.new("UICorner")
+local UIListLayout_10 = Instance.new("UIListLayout")
+local Tab1Content = Instance.new("Frame")
+local Sec_11 = Instance.new("TextLabel")
+local ButtonsHolder_11 = Instance.new("ScrollingFrame")
+local credits = Instance.new("Folder")
+local UIListLayout_11 = Instance.new("UIListLayout")
+local TextLabel_2 = Instance.new("TextLabel")
+local TextLabel_3 = Instance.new("TextLabel")
+local TextLabel_4 = Instance.new("TextLabel")
+local TextLabel_5 = Instance.new("TextLabel")
+
+--Properties:
+
+Xs.Name = "X's"
+Xs.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+Xs.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Xs.ResetOnSpawn = false
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = Xs
+MainFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+MainFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainFrame.BackgroundTransparency = 1.000
+MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderSizePixel = 0
+MainFrame.Position = UDim2.new(0.490849674, 0, 0.482164085, 0)
+MainFrame.Size = UDim2.new(0, 473, 0, 418)
+MainFrame.ZIndex = 999999997
+
+Title.Name = "Title"
+Title.Parent = MainFrame
+Title.BackgroundColor3 = Color3.fromRGB(55, 32, 74)
+Title.BackgroundTransparency = 0.400
+Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Title.BorderSizePixel = 0
+Title.Position = UDim2.new(-0.156448334, 0, -0.123827048, 0)
+Title.Size = UDim2.new(0, 612, 0, 36)
+
+TextLabel.Parent = Title
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.248486295, 0, 0.0803213939, 0)
+TextLabel.Size = UDim2.new(0, 329, 0, 29)
+TextLabel.Font = Enum.Font.ArialBold
+TextLabel.Text = "Ghxst v8 New Revamp!"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+UIGradient.Parent = TextLabel
+
+UICorner.CornerRadius = UDim.new(0, 10)
+UICorner.Parent = Title
+
+Background.Name = "Background"
+Background.Parent = MainFrame
+Background.Active = true
+Background.BackgroundColor3 = Color3.fromRGB(34, 17, 54)
+Background.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Background.BorderSizePixel = 0
+Background.Position = UDim2.new(0, -74, 0, -16)
+Background.Size = UDim2.new(1.30162728, 0, 0.846004367, 0)
+Background.ZIndex = -900000000
+
+UICorner_2.CornerRadius = UDim.new(0, 10)
+UICorner_2.Parent = Background
+
+BackgroundCustom.Name = "Background (Custom)"
+BackgroundCustom.Parent = Background
+BackgroundCustom.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+BackgroundCustom.BorderColor3 = Color3.fromRGB(0, 0, 0)
+BackgroundCustom.BorderSizePixel = 0
+BackgroundCustom.Position = UDim2.new(-9.91361944e-08, 0, 0.00889250636, 0)
+BackgroundCustom.Size = UDim2.new(0, 616, 0, 350)
+BackgroundCustom.Image = "rbxassetid://133541110989525"
+
+UICorner_3.CornerRadius = UDim.new(0, 10)
+UICorner_3.Parent = BackgroundCustom
+
+TabButtonsFrame.Name = "TabButtonsFrame"
+TabButtonsFrame.Parent = MainFrame
+TabButtonsFrame.Active = true
+TabButtonsFrame.BackgroundColor3 = Color3.fromRGB(36, 36, 36)
+TabButtonsFrame.BackgroundTransparency = 1.000
+TabButtonsFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TabButtonsFrame.BorderSizePixel = 0
+TabButtonsFrame.Position = UDim2.new(-0.151696622, 0, -0.0382774025, 0)
+TabButtonsFrame.Size = UDim2.new(0, 166, 0, 352)
+
+Tab2Button.Name = "Tab2Button"
+Tab2Button.Parent = TabButtonsFrame
+Tab2Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab2Button.BackgroundTransparency = 0.300
+Tab2Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab2Button.BorderSizePixel = 0
+Tab2Button.Position = UDim2.new(0.059193071, 0, 0.0713895932, 0)
+Tab2Button.Size = UDim2.new(0, 140, 0, 31)
+Tab2Button.Font = Enum.Font.SourceSans
+Tab2Button.Text = "Infinite Yield"
+Tab2Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab2Button.TextSize = 14.000
+Tab2Button.TextWrapped = true
+
+UICorner_4.CornerRadius = UDim.new(0, 6)
+UICorner_4.Parent = Tab2Button
+
+Tab3Button.Name = "Tab3Button"
+Tab3Button.Parent = TabButtonsFrame
+Tab3Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab3Button.BackgroundTransparency = 0.300
+Tab3Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab3Button.BorderSizePixel = 0
+Tab3Button.Position = UDim2.new(0.0652171671, 0, 0.124097496, 0)
+Tab3Button.Size = UDim2.new(0, 140, 0, 31)
+Tab3Button.Font = Enum.Font.SourceSans
+Tab3Button.Text = "R15 Animations"
+Tab3Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab3Button.TextSize = 14.000
+Tab3Button.TextWrapped = true
+
+UICorner_5.CornerRadius = UDim.new(0, 6)
+UICorner_5.Parent = Tab3Button
+
+Tab4Button.Name = "Tab4Button"
+Tab4Button.Parent = TabButtonsFrame
+Tab4Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab4Button.BackgroundTransparency = 0.300
+Tab4Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab4Button.BorderSizePixel = 0
+Tab4Button.Position = UDim2.new(0.059193071, 0, 0.177345306, 0)
+Tab4Button.Size = UDim2.new(0, 140, 0, 31)
+Tab4Button.Font = Enum.Font.SourceSans
+Tab4Button.Text = "Blox Fruits"
+Tab4Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab4Button.TextSize = 14.000
+Tab4Button.TextWrapped = true
+
+UICorner_6.CornerRadius = UDim.new(0, 6)
+UICorner_6.Parent = Tab4Button
+
+Tab5Button.Name = "Tab5Button"
+Tab5Button.Parent = TabButtonsFrame
+Tab5Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab5Button.BackgroundTransparency = 0.300
+Tab5Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab5Button.BorderSizePixel = 0
+Tab5Button.Position = UDim2.new(0.059193071, 0, 0.235078201, 0)
+Tab5Button.Size = UDim2.new(0, 140, 0, 31)
+Tab5Button.Font = Enum.Font.SourceSans
+Tab5Button.Text = "Arsenal"
+Tab5Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab5Button.TextSize = 14.000
+Tab5Button.TextWrapped = true
+
+UICorner_7.CornerRadius = UDim.new(0, 6)
+UICorner_7.Parent = Tab5Button
+
+Tab6Button.Name = "Tab6Button"
+Tab6Button.Parent = TabButtonsFrame
+Tab6Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab6Button.BackgroundTransparency = 0.300
+Tab6Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab6Button.BorderSizePixel = 0
+Tab6Button.Position = UDim2.new(0.0652171671, 0, 0.286257267, 0)
+Tab6Button.Size = UDim2.new(0, 140, 0, 31)
+Tab6Button.Font = Enum.Font.SourceSans
+Tab6Button.Text = "Rivals"
+Tab6Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab6Button.TextSize = 14.000
+Tab6Button.TextWrapped = true
+
+UICorner_8.CornerRadius = UDim.new(0, 6)
+UICorner_8.Parent = Tab6Button
+
+Tab7Button.Name = "Tab7Button"
+Tab7Button.Parent = TabButtonsFrame
+Tab7Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab7Button.BackgroundTransparency = 0.300
+Tab7Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab7Button.BorderSizePixel = 0
+Tab7Button.Position = UDim2.new(0.0652171671, 0, 0.342221051, 0)
+Tab7Button.Size = UDim2.new(0, 140, 0, 31)
+Tab7Button.Font = Enum.Font.SourceSans
+Tab7Button.Text = "(TOP) Universal"
+Tab7Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab7Button.TextSize = 14.000
+Tab7Button.TextWrapped = true
+
+UICorner_9.CornerRadius = UDim.new(0, 6)
+UICorner_9.Parent = Tab7Button
+
+Tab8Button.Name = "Tab8Button"
+Tab8Button.Parent = TabButtonsFrame
+Tab8Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab8Button.BackgroundTransparency = 0.300
+Tab8Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab8Button.BorderSizePixel = 0
+Tab8Button.Position = UDim2.new(0.059193071, 0, 0.396588176, 0)
+Tab8Button.Size = UDim2.new(0, 140, 0, 31)
+Tab8Button.Font = Enum.Font.SourceSans
+Tab8Button.Text = "JJS"
+Tab8Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab8Button.TextSize = 14.000
+Tab8Button.TextWrapped = true
+
+UICorner_10.CornerRadius = UDim.new(0, 6)
+UICorner_10.Parent = Tab8Button
+
+Tab9Button.Name = "Tab9Button"
+Tab9Button.Parent = TabButtonsFrame
+Tab9Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab9Button.BackgroundTransparency = 0.300
+Tab9Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab9Button.BorderSizePixel = 0
+Tab9Button.Position = UDim2.new(0.0652171671, 0, 0.452311575, 0)
+Tab9Button.Size = UDim2.new(0, 140, 0, 31)
+Tab9Button.Font = Enum.Font.SourceSans
+Tab9Button.Text = "Adopt Me!"
+Tab9Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab9Button.TextSize = 14.000
+Tab9Button.TextWrapped = true
+
+UICorner_11.CornerRadius = UDim.new(0, 6)
+UICorner_11.Parent = Tab9Button
+
+Tab10Button.Name = "Tab10Button"
+Tab10Button.Parent = TabButtonsFrame
+Tab10Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab10Button.BackgroundTransparency = 0.300
+Tab10Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab10Button.BorderSizePixel = 0
+Tab10Button.Position = UDim2.new(0.0652171671, 0, 0.510507584, 0)
+Tab10Button.Size = UDim2.new(0, 140, 0, 31)
+Tab10Button.Font = Enum.Font.SourceSans
+Tab10Button.Text = "Fish It"
+Tab10Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab10Button.TextSize = 14.000
+Tab10Button.TextWrapped = true
+
+UICorner_12.CornerRadius = UDim.new(0, 6)
+UICorner_12.Parent = Tab10Button
+
+Tab11Button.Name = "Tab11Button"
+Tab11Button.Parent = TabButtonsFrame
+Tab11Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab11Button.BackgroundTransparency = 0.300
+Tab11Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab11Button.BorderSizePixel = 0
+Tab11Button.Position = UDim2.new(0.0652171671, 0, 0.567923844, 0)
+Tab11Button.Size = UDim2.new(0, 140, 0, 31)
+Tab11Button.Font = Enum.Font.SourceSans
+Tab11Button.Text = "99 Nights In The Forest"
+Tab11Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab11Button.TextSize = 14.000
+Tab11Button.TextWrapped = true
+
+UICorner_13.CornerRadius = UDim.new(0, 6)
+UICorner_13.Parent = Tab11Button
+
+Tab1Button.Name = "Tab1Button"
+Tab1Button.Parent = TabButtonsFrame
+Tab1Button.BackgroundColor3 = Color3.fromRGB(57, 25, 124)
+Tab1Button.BackgroundTransparency = 0.300
+Tab1Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab1Button.BorderSizePixel = 0
+Tab1Button.Position = UDim2.new(0.059193071, 0, 0.0163656715, 0)
+Tab1Button.Size = UDim2.new(0, 140, 0, 31)
+Tab1Button.Font = Enum.Font.SourceSans
+Tab1Button.Text = "Credits Tab"
+Tab1Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tab1Button.TextSize = 14.000
+Tab1Button.TextWrapped = true
+
+UICorner_14.CornerRadius = UDim.new(0, 6)
+UICorner_14.Parent = Tab1Button
+
+Tab5Content.Name = "Tab5Content"
+Tab5Content.Parent = MainFrame
+Tab5Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab5Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab5Content.BackgroundTransparency = 0.700
+Tab5Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab5Content.BorderSizePixel = 0
+Tab5Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab5Content.Size = UDim2.new(0, 460, 0, 339)
+Tab5Content.Visible = false
+
+Sec.Name = "Sec"
+Sec.Parent = Tab5Content
+Sec.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec.BorderSizePixel = 0
+Sec.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec.Size = UDim2.new(0, 398, 0, 21)
+Sec.Font = Enum.Font.SourceSans
+Sec.Text = "Arsenal (Reworked!)"
+Sec.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec.TextScaled = true
+Sec.TextSize = 14.000
+Sec.TextWrapped = true
+
+ButtonsHolder.Name = "Buttons Holder"
+ButtonsHolder.Parent = Tab5Content
+ButtonsHolder.Active = true
+ButtonsHolder.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder.BackgroundTransparency = 1.000
+ButtonsHolder.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder.BorderSizePixel = 0
+ButtonsHolder.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons.Name = "Buttons"
+Buttons.Parent = ButtonsHolder
+
+Tbaohub.Name = "Tbao hub"
+Tbaohub.Parent = Buttons
+Tbaohub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+Tbaohub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tbaohub.BorderSizePixel = 0
+Tbaohub.Position = UDim2.new(0.0612599328, 0, 0.125034034, 0)
+Tbaohub.Size = UDim2.new(0, 427, 0, 50)
+Tbaohub.Font = Enum.Font.SourceSans
+Tbaohub.Text = "TBAO Hub"
+Tbaohub.TextColor3 = Color3.fromRGB(255, 255, 255)
+Tbaohub.TextSize = 14.000
+
+UICorner_15.Parent = Tbaohub
+
+FELIPEHub.Name = "FELIPE Hub"
+FELIPEHub.Parent = Buttons
+FELIPEHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+FELIPEHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+FELIPEHub.BorderSizePixel = 0
+FELIPEHub.Position = UDim2.new(0.0612599328, 0, 0.284739822, 0)
+FELIPEHub.Size = UDim2.new(0, 427, 0, 50)
+FELIPEHub.Font = Enum.Font.SourceSans
+FELIPEHub.Text = "FELIPE Hub"
+FELIPEHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+FELIPEHub.TextSize = 14.000
+
+UICorner_16.Parent = FELIPEHub
+
+UntitledArsenalScript.Name = "Untitled Arsenal Script"
+UntitledArsenalScript.Parent = Buttons
+UntitledArsenalScript.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+UntitledArsenalScript.BorderColor3 = Color3.fromRGB(0, 0, 0)
+UntitledArsenalScript.BorderSizePixel = 0
+UntitledArsenalScript.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+UntitledArsenalScript.Size = UDim2.new(0, 427, 0, 50)
+UntitledArsenalScript.Font = Enum.Font.SourceSans
+UntitledArsenalScript.Text = "Untitled Arsenal Script"
+UntitledArsenalScript.TextColor3 = Color3.fromRGB(255, 255, 255)
+UntitledArsenalScript.TextSize = 14.000
+
+UICorner_17.Parent = UntitledArsenalScript
+
+UIListLayout.Parent = Buttons
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Padding = UDim.new(0.0149999997, 15)
+
+Tab4Content.Name = "Tab4Content"
+Tab4Content.Parent = MainFrame
+Tab4Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab4Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab4Content.BackgroundTransparency = 0.700
+Tab4Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab4Content.BorderSizePixel = 0
+Tab4Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab4Content.Size = UDim2.new(0, 460, 0, 339)
+Tab4Content.Visible = false
+
+Sec_2.Name = "Sec"
+Sec_2.Parent = Tab4Content
+Sec_2.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_2.BorderSizePixel = 0
+Sec_2.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_2.Size = UDim2.new(0, 398, 0, 21)
+Sec_2.Font = Enum.Font.SourceSans
+Sec_2.Text = "Blox Fruits"
+Sec_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_2.TextScaled = true
+Sec_2.TextSize = 14.000
+Sec_2.TextWrapped = true
+
+ButtonsHolder_2.Name = "Buttons Holder"
+ButtonsHolder_2.Parent = Tab4Content
+ButtonsHolder_2.Active = true
+ButtonsHolder_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_2.BackgroundTransparency = 1.000
+ButtonsHolder_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_2.BorderSizePixel = 0
+ButtonsHolder_2.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_2.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_2.Name = "Buttons"
+Buttons_2.Parent = ButtonsHolder_2
+
+MinGamingHub.Name = "Min Gaming Hub"
+MinGamingHub.Parent = Buttons_2
+MinGamingHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+MinGamingHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MinGamingHub.BorderSizePixel = 0
+MinGamingHub.Position = UDim2.new(0.0452175848, 0, 0.137185216, 0)
+MinGamingHub.Size = UDim2.new(0, 427, 0, 50)
+MinGamingHub.Font = Enum.Font.SourceSans
+MinGamingHub.Text = "Min Gaming (Top Option! KEYLESS)"
+MinGamingHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+MinGamingHub.TextSize = 14.000
+
+UICorner_18.Parent = MinGamingHub
+
+SpeedHubX.Name = "Speed Hub X"
+SpeedHubX.Parent = Buttons_2
+SpeedHubX.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+SpeedHubX.BorderColor3 = Color3.fromRGB(0, 0, 0)
+SpeedHubX.BorderSizePixel = 0
+SpeedHubX.Position = UDim2.new(0.045217149, 0, 0.308954179, 0)
+SpeedHubX.Size = UDim2.new(0, 427, 0, 50)
+SpeedHubX.Font = Enum.Font.SourceSans
+SpeedHubX.Text = "Speed Hub X (Key)"
+SpeedHubX.TextColor3 = Color3.fromRGB(255, 255, 255)
+SpeedHubX.TextSize = 14.000
+
+UICorner_19.Parent = SpeedHubX
+
+MatsuneHubV1.Name = "Matsune Hub V1"
+MatsuneHubV1.Parent = Buttons_2
+MatsuneHubV1.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+MatsuneHubV1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MatsuneHubV1.BorderSizePixel = 0
+MatsuneHubV1.Position = UDim2.new(0.045217149, 0, 0.463794082, 0)
+MatsuneHubV1.Size = UDim2.new(0, 427, 0, 50)
+MatsuneHubV1.Font = Enum.Font.SourceSans
+MatsuneHubV1.Text = "Matsune Hub V1 (Unknown Client)"
+MatsuneHubV1.TextColor3 = Color3.fromRGB(255, 255, 255)
+MatsuneHubV1.TextSize = 14.000
+
+UICorner_20.Parent = MatsuneHubV1
+
+RedzHub.Name = "Redz Hub"
+RedzHub.Parent = Buttons_2
+RedzHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+RedzHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+RedzHub.BorderSizePixel = 0
+RedzHub.Position = UDim2.new(0.045217149, 0, 0.632679582, 0)
+RedzHub.Size = UDim2.new(0, 427, 0, 50)
+RedzHub.Font = Enum.Font.SourceSans
+RedzHub.Text = "Redz Hub (Official, Good Option, KEYLESS!!)"
+RedzHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+RedzHub.TextSize = 14.000
+
+UICorner_21.Parent = RedzHub
+
+UIListLayout_2.Parent = Buttons_2
+UIListLayout_2.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_2.Padding = UDim.new(0.0149999997, 15)
+
+Tab3Content.Name = "Tab3Content"
+Tab3Content.Parent = MainFrame
+Tab3Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab3Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab3Content.BackgroundTransparency = 0.700
+Tab3Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab3Content.BorderSizePixel = 0
+Tab3Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab3Content.Size = UDim2.new(0, 460, 0, 339)
+Tab3Content.Visible = false
+
+Sec_3.Name = "Sec"
+Sec_3.Parent = Tab3Content
+Sec_3.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_3.BorderSizePixel = 0
+Sec_3.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_3.Size = UDim2.new(0, 398, 0, 21)
+Sec_3.Font = Enum.Font.SourceSans
+Sec_3.Text = "R15 Animations"
+Sec_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_3.TextScaled = true
+Sec_3.TextSize = 14.000
+Sec_3.TextWrapped = true
+
+UICorner_22.CornerRadius = UDim.new(0, 4)
+UICorner_22.Parent = Sec_3
+
+ButtonsHolder_3.Name = "Buttons Holder"
+ButtonsHolder_3.Parent = Tab3Content
+ButtonsHolder_3.Active = true
+ButtonsHolder_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_3.BackgroundTransparency = 1.000
+ButtonsHolder_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_3.BorderSizePixel = 0
+ButtonsHolder_3.Position = UDim2.new(0.017825311, 0, 0.0935251042, 0)
+ButtonsHolder_3.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_3.Name = "Buttons"
+Buttons_3.Parent = ButtonsHolder_3
+
+BackFlip.Name = "BackFlip"
+BackFlip.Parent = Buttons_3
+BackFlip.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+BackFlip.BorderColor3 = Color3.fromRGB(0, 0, 0)
+BackFlip.BorderSizePixel = 0
+BackFlip.Position = UDim2.new(0.146659106, 0, 0.489211768, 0)
+BackFlip.Size = UDim2.new(0, 427, 0, 50)
+BackFlip.Font = Enum.Font.SourceSans
+BackFlip.Text = "Backflip (OLD) Keybinds: Z, X, C"
+BackFlip.TextColor3 = Color3.fromRGB(255, 255, 255)
+BackFlip.TextSize = 14.000
+
+UICorner_23.Parent = BackFlip
+
+ZombieRun.Name = "Zombie Run"
+ZombieRun.Parent = Buttons_3
+ZombieRun.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+ZombieRun.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ZombieRun.BorderSizePixel = 0
+ZombieRun.Position = UDim2.new(0.147004649, 0, 0.137901545, 0)
+ZombieRun.Size = UDim2.new(0, 427, 0, 50)
+ZombieRun.Font = Enum.Font.SourceSans
+ZombieRun.Text = "Zombie Run"
+ZombieRun.TextColor3 = Color3.fromRGB(255, 255, 255)
+ZombieRun.TextSize = 14.000
+
+UICorner_24.Parent = ZombieRun
+
+SystemBroken.Name = "System Broken"
+SystemBroken.Parent = Buttons_3
+SystemBroken.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+SystemBroken.BorderColor3 = Color3.fromRGB(0, 0, 0)
+SystemBroken.BorderSizePixel = 0
+SystemBroken.Position = UDim2.new(0.0380761586, 0, 0.168775469, 0)
+SystemBroken.Size = UDim2.new(0, 427, 0, 50)
+SystemBroken.Font = Enum.Font.SourceSans
+SystemBroken.Text = "System Broken"
+SystemBroken.TextColor3 = Color3.fromRGB(255, 255, 255)
+SystemBroken.TextSize = 14.000
+
+UICorner_25.Parent = SystemBroken
+
+UIListLayout_3.Parent = Buttons_3
+UIListLayout_3.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_3.Padding = UDim.new(0.0149999997, 15)
+
+AFEM.Name = "AFEM"
+AFEM.Parent = Buttons_3
+AFEM.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+AFEM.BorderColor3 = Color3.fromRGB(0, 0, 0)
+AFEM.BorderSizePixel = 0
+AFEM.Position = UDim2.new(0.0380761586, 0, 0.168775469, 0)
+AFEM.Size = UDim2.new(0, 427, 0, 50)
+AFEM.Font = Enum.Font.SourceSans
+AFEM.Text = "AFEM Emotes"
+AFEM.TextColor3 = Color3.fromRGB(255, 255, 255)
+AFEM.TextSize = 14.000
+
+UICorner_26.Parent = AFEM
+
+Tab2Content.Name = "Tab2Content"
+Tab2Content.Parent = MainFrame
+Tab2Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab2Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab2Content.BackgroundTransparency = 0.700
+Tab2Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab2Content.BorderSizePixel = 0
+Tab2Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab2Content.Size = UDim2.new(0, 460, 0, 339)
+Tab2Content.Visible = false
+
+Sec_4.Name = "Sec"
+Sec_4.Parent = Tab2Content
+Sec_4.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_4.BorderSizePixel = 0
+Sec_4.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_4.Size = UDim2.new(0, 398, 0, 21)
+Sec_4.Font = Enum.Font.Ubuntu
+Sec_4.Text = "Infinite Yield!!!"
+Sec_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_4.TextScaled = true
+Sec_4.TextSize = 14.000
+Sec_4.TextWrapped = true
+
+UICorner_27.CornerRadius = UDim.new(0, 4)
+UICorner_27.Parent = Sec_4
+
+ButtonsHolder_4.Name = "Buttons Holder"
+ButtonsHolder_4.Parent = Tab2Content
+ButtonsHolder_4.Active = true
+ButtonsHolder_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_4.BackgroundTransparency = 1.000
+ButtonsHolder_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_4.BorderSizePixel = 0
+ButtonsHolder_4.Position = UDim2.new(0.0348804481, 0, 0.0937266573, 0)
+ButtonsHolder_4.Size = UDim2.new(0, 460, 0, 324)
+ButtonsHolder_4.CanvasSize = UDim2.new(0, 0, 1, 0)
+
+Buttons_4.Name = "Buttons"
+Buttons_4.Parent = ButtonsHolder_4
+
+InfiniteYield.Name = "Infinite Yield"
+InfiniteYield.Parent = Buttons_4
+InfiniteYield.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+InfiniteYield.BorderColor3 = Color3.fromRGB(0, 0, 0)
+InfiniteYield.BorderSizePixel = 0
+InfiniteYield.Position = UDim2.new(0, 0, 0.0189701896, 0)
+InfiniteYield.Size = UDim2.new(0, 427, 0, 50)
+InfiniteYield.Font = Enum.Font.SourceSans
+InfiniteYield.Text = "Infinite Yield"
+InfiniteYield.TextColor3 = Color3.fromRGB(255, 255, 255)
+InfiniteYield.TextSize = 14.000
+
+UICorner_28.Parent = InfiniteYield
+
+UIListLayout_4.Parent = Buttons_4
+UIListLayout_4.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_4.Padding = UDim.new(0.0149999997, 15)
+
+Tab6Content.Name = "Tab6Content"
+Tab6Content.Parent = MainFrame
+Tab6Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab6Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab6Content.BackgroundTransparency = 0.700
+Tab6Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab6Content.BorderSizePixel = 0
+Tab6Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab6Content.Size = UDim2.new(0, 460, 0, 339)
+Tab6Content.Visible = false
+
+Sec_5.Name = "Sec"
+Sec_5.Parent = Tab6Content
+Sec_5.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_5.BorderSizePixel = 0
+Sec_5.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_5.Size = UDim2.new(0, 398, 0, 21)
+Sec_5.Font = Enum.Font.SourceSans
+Sec_5.Text = "Rivals"
+Sec_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_5.TextScaled = true
+Sec_5.TextSize = 14.000
+Sec_5.TextWrapped = true
+
+ButtonsHolder_5.Name = "Buttons Holder"
+ButtonsHolder_5.Parent = Tab6Content
+ButtonsHolder_5.Active = true
+ButtonsHolder_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_5.BackgroundTransparency = 1.000
+ButtonsHolder_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_5.BorderSizePixel = 0
+ButtonsHolder_5.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_5.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_5.Name = "Buttons"
+Buttons_5.Parent = ButtonsHolder_5
+
+YabujinHub.Name = "Yabujin Hub"
+YabujinHub.Parent = Buttons_5
+YabujinHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+YabujinHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+YabujinHub.BorderSizePixel = 0
+YabujinHub.Position = UDim2.new(0.0612599328, 0, 0.125034034, 0)
+YabujinHub.Size = UDim2.new(0, 427, 0, 50)
+YabujinHub.Font = Enum.Font.SourceSans
+YabujinHub.Text = "Yabujin Hub"
+YabujinHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+YabujinHub.TextSize = 14.000
+
+UICorner_29.Parent = YabujinHub
+
+NullzenHub.Name = "Nullzen Hub"
+NullzenHub.Parent = Buttons_5
+NullzenHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+NullzenHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+NullzenHub.BorderSizePixel = 0
+NullzenHub.Position = UDim2.new(0.0300601237, 0, 0.0843878016, 0)
+NullzenHub.Size = UDim2.new(0, 427, 0, 50)
+NullzenHub.Font = Enum.Font.SourceSans
+NullzenHub.Text = "Nullzen Hub"
+NullzenHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+NullzenHub.TextSize = 14.000
+
+UICorner_30.Parent = NullzenHub
+
+Z3USHub.Name = "Z3US Hub"
+Z3USHub.Parent = Buttons_5
+Z3USHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+Z3USHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Z3USHub.BorderSizePixel = 0
+Z3USHub.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+Z3USHub.Size = UDim2.new(0, 427, 0, 50)
+Z3USHub.Font = Enum.Font.SourceSans
+Z3USHub.Text = "Z3US Hub _SilentAIM"
+Z3USHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+Z3USHub.TextSize = 14.000
+
+UICorner_31.Parent = Z3USHub
+
+UIListLayout_5.Parent = Buttons_5
+UIListLayout_5.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_5.Padding = UDim.new(0.0149999997, 15)
+
+FlowRivals.Name = "Flow Rivals"
+FlowRivals.Parent = Buttons_5
+FlowRivals.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+FlowRivals.BorderColor3 = Color3.fromRGB(0, 0, 0)
+FlowRivals.BorderSizePixel = 0
+FlowRivals.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+FlowRivals.Size = UDim2.new(0, 427, 0, 50)
+FlowRivals.Font = Enum.Font.SourceSans
+FlowRivals.Text = "Flow Rivals Script"
+FlowRivals.TextColor3 = Color3.fromRGB(255, 255, 255)
+FlowRivals.TextSize = 14.000
+
+UICorner_32.Parent = FlowRivals
+
+Tab7Content.Name = "Tab7Content"
+Tab7Content.Parent = MainFrame
+Tab7Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab7Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab7Content.BackgroundTransparency = 0.700
+Tab7Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab7Content.BorderSizePixel = 0
+Tab7Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab7Content.Size = UDim2.new(0, 460, 0, 339)
+Tab7Content.Visible = false
+
+Sec_6.Name = "Sec"
+Sec_6.Parent = Tab7Content
+Sec_6.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_6.BorderSizePixel = 0
+Sec_6.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_6.Size = UDim2.new(0, 398, 0, 21)
+Sec_6.Font = Enum.Font.SourceSans
+Sec_6.Text = "Universal (If doesnt work, try Rig 6.)"
+Sec_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_6.TextScaled = true
+Sec_6.TextSize = 14.000
+Sec_6.TextWrapped = true
+
+ButtonsHolder_6.Name = "Buttons Holder"
+ButtonsHolder_6.Parent = Tab7Content
+ButtonsHolder_6.Active = true
+ButtonsHolder_6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_6.BackgroundTransparency = 1.000
+ButtonsHolder_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_6.BorderSizePixel = 0
+ButtonsHolder_6.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_6.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_6.Name = "Buttons"
+Buttons_6.Parent = ButtonsHolder_6
+
+FESpyDrone.Name = "FE Spy Drone"
+FESpyDrone.Parent = Buttons_6
+FESpyDrone.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+FESpyDrone.BorderColor3 = Color3.fromRGB(0, 0, 0)
+FESpyDrone.BorderSizePixel = 0
+FESpyDrone.Position = UDim2.new(-0.384769589, 0, 0.0792857558, 0)
+FESpyDrone.Size = UDim2.new(0, 427, 0, 50)
+FESpyDrone.Font = Enum.Font.SourceSans
+FESpyDrone.Text = "FE Spy Drone (R6) (Hats Needed, Check On Youtube Dark Eccentric)"
+FESpyDrone.TextColor3 = Color3.fromRGB(255, 255, 255)
+FESpyDrone.TextSize = 14.000
+
+UICorner_33.Parent = FESpyDrone
+
+FreeCam.Name = "FreeCam"
+FreeCam.Parent = Buttons_6
+FreeCam.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+FreeCam.BorderColor3 = Color3.fromRGB(0, 0, 0)
+FreeCam.BorderSizePixel = 0
+FreeCam.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+FreeCam.Size = UDim2.new(0, 427, 0, 50)
+FreeCam.Font = Enum.Font.SourceSans
+FreeCam.Text = "FreeCam"
+FreeCam.TextColor3 = Color3.fromRGB(255, 255, 255)
+FreeCam.TextSize = 14.000
+
+UICorner_34.Parent = FreeCam
+
+UIListLayout_6.Parent = Buttons_6
+UIListLayout_6.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_6.Padding = UDim.new(0.0149999997, 15)
+
+FeBtools.Name = "Fe Btools"
+FeBtools.Parent = Buttons_6
+FeBtools.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+FeBtools.BorderColor3 = Color3.fromRGB(0, 0, 0)
+FeBtools.BorderSizePixel = 0
+FeBtools.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+FeBtools.Size = UDim2.new(0, 427, 0, 50)
+FeBtools.Font = Enum.Font.SourceSans
+FeBtools.Text = "Fe Btools (Uses hats!) R6"
+FeBtools.TextColor3 = Color3.fromRGB(255, 255, 255)
+FeBtools.TextSize = 14.000
+
+UICorner_35.Parent = FeBtools
+
+Sirius.Name = "Sirius"
+Sirius.Parent = Buttons_6
+Sirius.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+Sirius.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sirius.BorderSizePixel = 0
+Sirius.Position = UDim2.new(0.0380761586, 0, 0.161632672, 0)
+Sirius.Size = UDim2.new(0, 427, 0, 50)
+Sirius.Font = Enum.Font.SourceSans
+Sirius.Text = "Sirius (Try Once You Will Love It!)"
+Sirius.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sirius.TextSize = 14.000
+
+UICorner_36.Parent = Sirius
+
+Tab8Content.Name = "Tab8Content"
+Tab8Content.Parent = MainFrame
+Tab8Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab8Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab8Content.BackgroundTransparency = 0.700
+Tab8Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab8Content.BorderSizePixel = 0
+Tab8Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab8Content.Size = UDim2.new(0, 460, 0, 339)
+Tab8Content.Visible = false
+
+Sec_7.Name = "Sec"
+Sec_7.Parent = Tab8Content
+Sec_7.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_7.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_7.BorderSizePixel = 0
+Sec_7.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_7.Size = UDim2.new(0, 398, 0, 21)
+Sec_7.Font = Enum.Font.SourceSans
+Sec_7.Text = "Jujutsu Shenanigans (JJS) (Less But Good!)"
+Sec_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_7.TextScaled = true
+Sec_7.TextSize = 14.000
+Sec_7.TextWrapped = true
+
+ButtonsHolder_7.Name = "Buttons Holder"
+ButtonsHolder_7.Parent = Tab8Content
+ButtonsHolder_7.Active = true
+ButtonsHolder_7.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_7.BackgroundTransparency = 1.000
+ButtonsHolder_7.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_7.BorderSizePixel = 0
+ButtonsHolder_7.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_7.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_7.Name = "Buttons"
+Buttons_7.Parent = ButtonsHolder_7
+
+TBOJujutsuShenanigans.Name = "TBO | Jujutsu Shenanigans"
+TBOJujutsuShenanigans.Parent = Buttons_7
+TBOJujutsuShenanigans.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+TBOJujutsuShenanigans.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TBOJujutsuShenanigans.BorderSizePixel = 0
+TBOJujutsuShenanigans.Position = UDim2.new(0.0380761586, 0, -0.00408160174, 0)
+TBOJujutsuShenanigans.Size = UDim2.new(0, 427, 0, 50)
+TBOJujutsuShenanigans.Font = Enum.Font.SourceSans
+TBOJujutsuShenanigans.Text = "TBO | Jujutsu Shenanigans (Keyless)"
+TBOJujutsuShenanigans.TextColor3 = Color3.fromRGB(255, 255, 255)
+TBOJujutsuShenanigans.TextSize = 14.000
+
+UICorner_37.Parent = TBOJujutsuShenanigans
+
+ImpHubX.Name = "Imp Hub X"
+ImpHubX.Parent = Buttons_7
+ImpHubX.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+ImpHubX.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImpHubX.BorderSizePixel = 0
+ImpHubX.Position = UDim2.new(-0.384769589, 0, 0.0792857558, 0)
+ImpHubX.Size = UDim2.new(0, 427, 0, 50)
+ImpHubX.Font = Enum.Font.SourceSans
+ImpHubX.Text = "Imp Hub X"
+ImpHubX.TextColor3 = Color3.fromRGB(255, 255, 255)
+ImpHubX.TextSize = 14.000
+
+UICorner_38.Parent = ImpHubX
+
+UIListLayout_7.Parent = Buttons_7
+UIListLayout_7.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_7.Padding = UDim.new(0.0149999997, 15)
+
+Tab9Content.Name = "Tab9Content"
+Tab9Content.Parent = MainFrame
+Tab9Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab9Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab9Content.BackgroundTransparency = 0.700
+Tab9Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab9Content.BorderSizePixel = 0
+Tab9Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab9Content.Size = UDim2.new(0, 460, 0, 339)
+Tab9Content.Visible = false
+
+Sec_8.Name = "Sec"
+Sec_8.Parent = Tab9Content
+Sec_8.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_8.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_8.BorderSizePixel = 0
+Sec_8.Position = UDim2.new(0.0670000017, 0, 0.0270000007, 0)
+Sec_8.Size = UDim2.new(0, 398, 0, 21)
+Sec_8.Font = Enum.Font.SourceSans
+Sec_8.Text = "Adopt Me! (NEW!)"
+Sec_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_8.TextScaled = true
+Sec_8.TextSize = 14.000
+Sec_8.TextWrapped = true
+
+ButtonsHolder_8.Name = "Buttons Holder"
+ButtonsHolder_8.Parent = Tab9Content
+ButtonsHolder_8.Active = true
+ButtonsHolder_8.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_8.BackgroundTransparency = 1.000
+ButtonsHolder_8.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_8.BorderSizePixel = 0
+ButtonsHolder_8.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_8.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_8.Name = "Buttons"
+Buttons_8.Parent = ButtonsHolder_8
+
+RageSploit.Name = "RageSploit"
+RageSploit.Parent = Buttons_8
+RageSploit.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+RageSploit.BorderColor3 = Color3.fromRGB(0, 0, 0)
+RageSploit.BorderSizePixel = 0
+RageSploit.Position = UDim2.new(0.0380761586, 0, -0.00408160174, 0)
+RageSploit.Size = UDim2.new(0, 427, 0, 50)
+RageSploit.Font = Enum.Font.SourceSans
+RageSploit.Text = "RageSploit | Adopt me (UNVERIFIED)"
+RageSploit.TextColor3 = Color3.fromRGB(255, 255, 255)
+RageSploit.TextSize = 14.000
+
+UICorner_39.Parent = RageSploit
+
+Adoptmescript.Name = "Adopt me script"
+Adoptmescript.Parent = Buttons_8
+Adoptmescript.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+Adoptmescript.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Adoptmescript.BorderSizePixel = 0
+Adoptmescript.Position = UDim2.new(-0.384769589, 0, 0.0792857558, 0)
+Adoptmescript.Size = UDim2.new(0, 427, 0, 50)
+Adoptmescript.Font = Enum.Font.SourceSans
+Adoptmescript.Text = "Adopt Me Script"
+Adoptmescript.TextColor3 = Color3.fromRGB(255, 255, 255)
+Adoptmescript.TextSize = 14.000
+
+UICorner_40.Parent = Adoptmescript
+
+UIListLayout_8.Parent = Buttons_8
+UIListLayout_8.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_8.Padding = UDim.new(0.0149999997, 15)
+
+Tab10Content.Name = "Tab10Content"
+Tab10Content.Parent = MainFrame
+Tab10Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab10Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab10Content.BackgroundTransparency = 0.700
+Tab10Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab10Content.BorderSizePixel = 0
+Tab10Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab10Content.Size = UDim2.new(0, 460, 0, 339)
+
+Sec_9.Name = "Sec"
+Sec_9.Parent = Tab10Content
+Sec_9.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_9.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_9.BorderSizePixel = 0
+Sec_9.Position = UDim2.new(0.0669999495, 0, 0.02700001, 0)
+Sec_9.Size = UDim2.new(0, 398, 0, 21)
+Sec_9.Font = Enum.Font.SourceSans
+Sec_9.Text = "Fish It (NEW!)"
+Sec_9.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_9.TextScaled = true
+Sec_9.TextSize = 14.000
+Sec_9.TextWrapped = true
+
+ButtonsHolder_9.Name = "Buttons Holder"
+ButtonsHolder_9.Parent = Tab10Content
+ButtonsHolder_9.Active = true
+ButtonsHolder_9.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_9.BackgroundTransparency = 1.000
+ButtonsHolder_9.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_9.BorderSizePixel = 0
+ButtonsHolder_9.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_9.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_9.Name = "Buttons"
+Buttons_9.Parent = ButtonsHolder_9
+
+StreeHub.Name = "Stree Hub"
+StreeHub.Parent = Buttons_9
+StreeHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+StreeHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+StreeHub.BorderSizePixel = 0
+StreeHub.Position = UDim2.new(0.0380761586, 0, -0.00408160174, 0)
+StreeHub.Size = UDim2.new(0, 427, 0, 50)
+StreeHub.Font = Enum.Font.SourceSans
+StreeHub.Text = "Stree Hub"
+StreeHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+StreeHub.TextSize = 14.000
+
+UICorner_41.Parent = StreeHub
+
+PoopHub.Name = "Poop Hub"
+PoopHub.Parent = Buttons_9
+PoopHub.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+PoopHub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+PoopHub.BorderSizePixel = 0
+PoopHub.Position = UDim2.new(-0.384769589, 0, 0.0792857558, 0)
+PoopHub.Size = UDim2.new(0, 427, 0, 50)
+PoopHub.Font = Enum.Font.SourceSans
+PoopHub.Text = "Poop Hub (Keyless)"
+PoopHub.TextColor3 = Color3.fromRGB(255, 255, 255)
+PoopHub.TextSize = 14.000
+
+UICorner_42.Parent = PoopHub
+
+UIListLayout_9.Parent = Buttons_9
+UIListLayout_9.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_9.Padding = UDim.new(0.0149999997, 15)
+
+Tab11Content.Name = "Tab11Content"
+Tab11Content.Parent = MainFrame
+Tab11Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab11Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab11Content.BackgroundTransparency = 0.700
+Tab11Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab11Content.BorderSizePixel = 0
+Tab11Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab11Content.Size = UDim2.new(0, 460, 0, 339)
+Tab11Content.Visible = false
+
+Sec_10.Name = "Sec"
+Sec_10.Parent = Tab11Content
+Sec_10.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_10.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_10.BorderSizePixel = 0
+Sec_10.Position = UDim2.new(0.0673909038, 0, 0.027293263, 0)
+Sec_10.Size = UDim2.new(0, 398, 0, 21)
+Sec_10.Font = Enum.Font.SourceSans
+Sec_10.Text = "99 Nights In The Forest"
+Sec_10.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_10.TextScaled = true
+Sec_10.TextSize = 14.000
+Sec_10.TextWrapped = true
+
+ButtonsHolder_10.Name = "Buttons Holder"
+ButtonsHolder_10.Parent = Tab11Content
+ButtonsHolder_10.Active = true
+ButtonsHolder_10.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_10.BackgroundTransparency = 1.000
+ButtonsHolder_10.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_10.BorderSizePixel = 0
+ButtonsHolder_10.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_10.Size = UDim2.new(0, 460, 0, 324)
+
+Buttons_10.Name = "Buttons"
+Buttons_10.Parent = ButtonsHolder_10
+
+Voidware.Name = "Voidware"
+Voidware.Parent = Buttons_10
+Voidware.BackgroundColor3 = Color3.fromRGB(44, 19, 93)
+Voidware.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Voidware.BorderSizePixel = 0
+Voidware.Position = UDim2.new(0, 0, 0.00442477874, 0)
+Voidware.Size = UDim2.new(0, 427, 0, 50)
+Voidware.Font = Enum.Font.SourceSans
+Voidware.Text = "Voidware"
+Voidware.TextColor3 = Color3.fromRGB(255, 255, 255)
+Voidware.TextSize = 14.000
+
+UICorner_43.Parent = Voidware
+
+UIListLayout_10.Parent = Buttons_10
+UIListLayout_10.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_10.Padding = UDim.new(0.0149999997, 15)
+
+Tab1Content.Name = "Tab1Content"
+Tab1Content.Parent = MainFrame
+Tab1Content.AnchorPoint = Vector2.new(0.5, 0.5)
+Tab1Content.BackgroundColor3 = Color3.fromRGB(48, 27, 66)
+Tab1Content.BackgroundTransparency = 0.700
+Tab1Content.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Tab1Content.BorderSizePixel = 0
+Tab1Content.Position = UDim2.new(0.653999984, 0, 0.368000001, 0)
+Tab1Content.Size = UDim2.new(0, 460, 0, 339)
+Tab1Content.Visible = false
+
+Sec_11.Name = "Sec"
+Sec_11.Parent = Tab1Content
+Sec_11.BackgroundColor3 = Color3.fromRGB(25, 11, 54)
+Sec_11.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Sec_11.BorderSizePixel = 0
+Sec_11.Position = UDim2.new(0.0673909038, 0, 0.027293263, 0)
+Sec_11.Size = UDim2.new(0, 398, 0, 21)
+Sec_11.Font = Enum.Font.SourceSans
+Sec_11.Text = "Credits!"
+Sec_11.TextColor3 = Color3.fromRGB(255, 255, 255)
+Sec_11.TextScaled = true
+Sec_11.TextSize = 14.000
+Sec_11.TextWrapped = true
+
+ButtonsHolder_11.Name = "Buttons Holder"
+ButtonsHolder_11.Parent = Tab1Content
+ButtonsHolder_11.Active = true
+ButtonsHolder_11.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ButtonsHolder_11.BackgroundTransparency = 1.000
+ButtonsHolder_11.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ButtonsHolder_11.BorderSizePixel = 0
+ButtonsHolder_11.Position = UDim2.new(0.0303030312, 0, 0.107913598, 0)
+ButtonsHolder_11.Size = UDim2.new(0, 460, 0, 324)
+
+credits.Name = "credits"
+credits.Parent = ButtonsHolder_11
+
+UIListLayout_11.Parent = credits
+UIListLayout_11.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout_11.Padding = UDim.new(0.0149999997, 15)
+
+TextLabel_2.Parent = credits
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0, 0, 0.0235987753, 0)
+TextLabel_2.Size = UDim2.new(0, 415, 0, 50)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "This Script Was Made By Arxcee. Mostly Known As Naoya_Dev or Naoya."
+TextLabel_2.TextColor3 = Color3.fromRGB(46, 255, 35)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+
+TextLabel_3.Parent = credits
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.BackgroundTransparency = 1.000
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0, 0, 0.0235987753, 0)
+TextLabel_3.Size = UDim2.new(0, 415, 0, 50)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = "This was made in 2020, NatNat also helped me finish it, ''NatNat'' on discord."
+TextLabel_3.TextColor3 = Color3.fromRGB(255, 0, 4)
+TextLabel_3.TextSize = 25.000
+TextLabel_3.TextWrapped = true
+
+TextLabel_4.Parent = credits
+TextLabel_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.BackgroundTransparency = 1.000
+TextLabel_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.Position = UDim2.new(0, 0, 0.0235987753, 0)
+TextLabel_4.Size = UDim2.new(0, 415, 0, 50)
+TextLabel_4.Font = Enum.Font.SourceSans
+TextLabel_4.Text = "There is a special version of it, only obtainable if you see me in-game."
+TextLabel_4.TextColor3 = Color3.fromRGB(255, 244, 88)
+TextLabel_4.TextScaled = true
+TextLabel_4.TextSize = 14.000
+TextLabel_4.TextWrapped = true
+
+TextLabel_5.Parent = credits
+TextLabel_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.BackgroundTransparency = 1.000
+TextLabel_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.Position = UDim2.new(0, 0, 0.0235987753, 0)
+TextLabel_5.Size = UDim2.new(0, 415, 0, 50)
+TextLabel_5.Font = Enum.Font.SourceSans
+TextLabel_5.Text = "Copyright 2026 Ghxst Series"
+TextLabel_5.TextColor3 = Color3.fromRGB(71, 172, 172)
+TextLabel_5.TextScaled = true
+TextLabel_5.TextSize = 14.000
+TextLabel_5.TextWrapped = true
+
+-- Scripts:
+
+local function FWBPFIM_fake_script() -- Xs.Keybind System 
+	local script = Instance.new('LocalScript', Xs)
+
+	local screenGui = script.Parent
+	local toggleKey = Enum.KeyCode.LeftControl
+	
+	local isVisible = true
+	
+	local function toggleVisibility()
+		isVisible = not isVisible
+		screenGui.Enabled = isVisible
+	end
+	
+	game:GetService('UserInputService').InputBegan:Connect(function(input, processed)
+		if not processed and input.KeyCode == toggleKey then
+			toggleVisibility()
+		end
+	end)
+	
+end
+coroutine.wrap(FWBPFIM_fake_script)()
+local function AFZQTWU_fake_script() -- Xs.Blur 
+	local script = Instance.new('LocalScript', Xs)
+
+	local gui = script.Parent
+	local Lighting = game:GetService("Lighting")
+	local TweenService = game:GetService("TweenService")
+	
+	local blur = Lighting:FindFirstChild("GhxstBlur")
+	
+	if not blur then
+		blur = Instance.new("BlurEffect")
+		blur.Name = "GhxstBlur"
+		blur.Size = 0
+		blur.Parent = Lighting
+	end
+	
+	local function blurIn()
+		-- start almost invisible (NO CUT AT ALL)
+		blur.Size = 1
+	
+		local tween = TweenService:Create(
+			blur,
+			TweenInfo.new(2, Enum.EasingStyle.Sine, Enum.EasingDirection.Out),
+			{Size = 30} -- stronger blur
+		)
+		tween:Play()
+	end
+	
+	local function blurOut()
+		local tween = TweenService:Create(
+			blur,
+			TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.Out),
+			{Size = 0}
+		)
+		tween:Play()
+	end
+	
+	gui:GetPropertyChangedSignal("Enabled"):Connect(function()
+		if gui.Enabled then
+			blurIn()
+		else
+			blurOut()
+		end
+	end)
+	
+	if gui.Enabled then
+		blurIn()
+	end
+end
+coroutine.wrap(AFZQTWU_fake_script)()
+local function NQZAF_fake_script() -- MainFrame.drag 
+	local script = Instance.new('LocalScript', MainFrame)
+
+	local TweenService = game:GetService("TweenService")
+	local UserInputService = game:GetService("UserInputService")
+	
+	local frame = script.Parent
+	
+	local dragging = false
+	local dragInput, mousePos, framePos
+	local lastMousePos, lastGoalPos
+	local dragSpeed = 0.1
+	
+	local function lerp(a, b, m)
+		return a + (b - a) * m
+	end
+	
+	local function update(input)
+		local delta = input.Position - mousePos
+		local newPos = UDim2.new(
+			framePos.X.Scale,
+			framePos.X.Offset + delta.X,
+			framePos.Y.Scale,
+			framePos.Y.Offset + delta.Y
+		)
+		lastGoalPos = newPos
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			mousePos = input.Position
+			framePos = frame.Position
+			lastMousePos = mousePos
+			lastGoalPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if dragging and input == dragInput then
+			update(input)
+		end
+	end)
+	
+	game:GetService("RunService").RenderStepped:Connect(function()
+		if dragging then
+			frame.Position = UDim2.new(
+				lerp(frame.Position.X.Scale, lastGoalPos.X.Scale, dragSpeed),
+				lerp(frame.Position.X.Offset, lastGoalPos.X.Offset, dragSpeed),
+				lerp(frame.Position.Y.Scale, lastGoalPos.Y.Scale, dragSpeed),
+				lerp(frame.Position.Y.Offset, lastGoalPos.Y.Offset, dragSpeed)
+			)
+		end
+	end)
+	
+end
+coroutine.wrap(NQZAF_fake_script)()
+local function SFCX_fake_script() -- MainFrame.Tabs System Handler 
+	local script = Instance.new('LocalScript', MainFrame)
+
+	local mainFrame = script.Parent 
+	local screenGui = mainFrame.Parent
+	local tabButtonsFrame = mainFrame:WaitForChild("TabButtonsFrame")
+	local defaultButtonTextColor = Color3.fromRGB(192, 192, 192)
+	local selectedButtonTextColor = Color3.fromRGB(255, 255, 255)
+	local function showTab(tabNumber)
+		print("Attempting to show Tab:", tabNumber)
+		for i = 1, 50 do
+			local tabContent = mainFrame:FindFirstChild("Tab" .. i .. "Content")
+			local tabButton = tabButtonsFrame:FindFirstChild("Tab" .. i .. "Button")
+			if tabContent then
+				tabContent.Visible = false
+			end
+			if tabButton then
+				tabButton.TextColor3 = defaultButtonTextColor
+			end
+		end
+		local selectedTabContent = mainFrame:FindFirstChild("Tab" .. tabNumber .. "Content")
+		local selectedTabButton = tabButtonsFrame:FindFirstChild("Tab" .. tabNumber .. "Button")
+	
+		if selectedTabContent then
+			selectedTabContent.Visible = true
+			print("Displayed content for Tab:", tabNumber)
+		else
+			print("Content frame not found for Tab:", tabNumber)
+		end
+	
+		if selectedTabButton then
+			selectedTabButton.TextColor3 = selectedButtonTextColor
+		else
+			print("Button not found for Tab:", tabNumber)
+		end
+	end
+	for i = 1, 50 do
+		local tabButton = tabButtonsFrame:FindFirstChild("Tab" .. i .. "Button")
+	
+		if tabButton then
+			tabButton.MouseButton1Click:Connect(function()
+				print("Tab button clicked:", i)
+				showTab(i)
+			end)
+		else
+			print("Button not found:", "Tab" .. i .. "Button")
+		end
+	end
+	showTab(1)
+	
+end
+coroutine.wrap(SFCX_fake_script)()
+local function VGTUG_fake_script() -- TextLabel.LocalScript 
+	local script = Instance.new('LocalScript', TextLabel)
+
+	local label = script.Parent
+	local TweenService = game:GetService("TweenService")
+	
+	-- create gradient if missing
+	local gradient = label:FindFirstChildOfClass("UIGradient")
+	if not gradient then
+		gradient = Instance.new("UIGradient")
+		gradient.Parent = label
+	end
+	
+	-- extended sequence (repeats colors so it never "ends")
+	gradient.Color = ColorSequence.new{
+		ColorSequenceKeypoint.new(0.0, Color3.fromRGB(92, 30, 116)),     -- Red
+		ColorSequenceKeypoint.new(0.2, Color3.fromRGB(49, 34, 72)),     -- Blue
+		ColorSequenceKeypoint.new(0.4, Color3.fromRGB(128, 0, 128)),   -- Purple
+		ColorSequenceKeypoint.new(0.6, Color3.fromRGB(120, 79, 150)),     -- Red
+		ColorSequenceKeypoint.new(0.8, Color3.fromRGB(83, 46, 126)),     -- Blue
+		ColorSequenceKeypoint.new(1.0, Color3.fromRGB(128, 0, 128))    -- Purple
+	}
+	
+	gradient.Rotation = 0
+	
+	-- smooth infinite tween (no hard reset feeling)
+	while true do
+		local tween = TweenService:Create(
+			gradient,
+			TweenInfo.new(6, Enum.EasingStyle.Linear),
+			{Offset = Vector2.new(1, 0)}
+		)
+	
+		tween:Play()
+		tween.Completed:Wait()
+	
+		-- instead of snapping visibly, instantly jump but it's hidden because pattern repeats
+		gradient.Offset = Vector2.new(0, 0)
+	end
+end
+coroutine.wrap(VGTUG_fake_script)()
+local function FYHZ_fake_script() -- TabButtonsFrame.LocalScript 
+	local script = Instance.new('LocalScript', TabButtonsFrame)
+
+	local frame = script.Parent
+	local defaultColor = Color3.fromRGB(33, 33, 33)
+	local highlightColor = Color3.fromRGB(106, 106, 106)
+	
+	local function onTabClicked(clickedButton)
+		for _, child in ipairs(frame:GetChildren()) do
+			if child:IsA("TextButton") then
+				if child == clickedButton then
+					child.BackgroundColor3 = highlightColor
+				else
+					child.BackgroundColor3 = defaultColor
+				end
+			end
+		end
+	end
+	
+	for _, child in ipairs(frame:GetChildren()) do
+		if child:IsA("TextButton") then
+			child.BackgroundColor3 = defaultColor
+			child.MouseButton1Click:Connect(function()
+				onTabClicked(child)
+			end)
+		end
+	end
+	
+end
+coroutine.wrap(FYHZ_fake_script)()
+local function PJHMTJ_fake_script() -- Tab2Button.Click 
+	local script = Instance.new('LocalScript', Tab2Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(PJHMTJ_fake_script)()
+local function TVYUKV_fake_script() -- Tab3Button.Click 
+	local script = Instance.new('LocalScript', Tab3Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(TVYUKV_fake_script)()
+local function AQFAY_fake_script() -- Tab4Button.Click 
+	local script = Instance.new('LocalScript', Tab4Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(AQFAY_fake_script)()
+local function YZJITAE_fake_script() -- Tab5Button.Click 
+	local script = Instance.new('LocalScript', Tab5Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(YZJITAE_fake_script)()
+local function NSZZKEG_fake_script() -- Tab6Button.Click 
+	local script = Instance.new('LocalScript', Tab6Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(NSZZKEG_fake_script)()
+local function TSQSU_fake_script() -- Tab7Button.Click 
+	local script = Instance.new('LocalScript', Tab7Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(TSQSU_fake_script)()
+local function UHNM_fake_script() -- Tab8Button.Click 
+	local script = Instance.new('LocalScript', Tab8Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(UHNM_fake_script)()
+local function YBHACI_fake_script() -- Tab9Button.Click 
+	local script = Instance.new('LocalScript', Tab9Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(YBHACI_fake_script)()
+local function ELIDT_fake_script() -- Tab10Button.Click 
+	local script = Instance.new('LocalScript', Tab10Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(ELIDT_fake_script)()
+local function QMKDYII_fake_script() -- Tab11Button.Click 
+	local script = Instance.new('LocalScript', Tab11Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(QMKDYII_fake_script)()
+local function QJGQIM_fake_script() -- Tab1Button.Click 
+	local script = Instance.new('LocalScript', Tab1Button)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(QJGQIM_fake_script)()
+local function CUUOUSU_fake_script() -- Tbaohub.Click 
+	local script = Instance.new('LocalScript', Tbaohub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(CUUOUSU_fake_script)()
+local function EQJXDZL_fake_script() -- FELIPEHub.Click 
+	local script = Instance.new('LocalScript', FELIPEHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(EQJXDZL_fake_script)()
+local function HNUWKS_fake_script() -- UntitledArsenalScript.Click 
+	local script = Instance.new('LocalScript', UntitledArsenalScript)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(HNUWKS_fake_script)()
+local function FVUMXV_fake_script() -- MinGamingHub.Click 
+	local script = Instance.new('LocalScript', MinGamingHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(FVUMXV_fake_script)()
+local function OBLZV_fake_script() -- SpeedHubX.Click 
+	local script = Instance.new('LocalScript', SpeedHubX)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(OBLZV_fake_script)()
+local function HJHRXRD_fake_script() -- MatsuneHubV1.Click 
+	local script = Instance.new('LocalScript', MatsuneHubV1)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(HJHRXRD_fake_script)()
+local function IYHZGCF_fake_script() -- RedzHub.Click 
+	local script = Instance.new('LocalScript', RedzHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(IYHZGCF_fake_script)()
+local function KCBFYGJ_fake_script() -- BackFlip.Click 
+	local script = Instance.new('LocalScript', BackFlip)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(KCBFYGJ_fake_script)()
+local function NIBAEDM_fake_script() -- ZombieRun.Click 
+	local script = Instance.new('LocalScript', ZombieRun)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(NIBAEDM_fake_script)()
+local function SDNRBQW_fake_script() -- SystemBroken.Click 
+	local script = Instance.new('LocalScript', SystemBroken)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(SDNRBQW_fake_script)()
+local function PTDHA_fake_script() -- AFEM.Click 
+	local script = Instance.new('LocalScript', AFEM)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(PTDHA_fake_script)()
+local function JNSXOXM_fake_script() -- InfiniteYield.Click 
+	local script = Instance.new('LocalScript', InfiniteYield)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(JNSXOXM_fake_script)()
+local function MLEZRB_fake_script() -- YabujinHub.Click 
+	local script = Instance.new('LocalScript', YabujinHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(MLEZRB_fake_script)()
+local function KCBXAFW_fake_script() -- NullzenHub.Click 
+	local script = Instance.new('LocalScript', NullzenHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(KCBXAFW_fake_script)()
+local function JKEWP_fake_script() -- Z3USHub.Click 
+	local script = Instance.new('LocalScript', Z3USHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(JKEWP_fake_script)()
+local function XSED_fake_script() -- FlowRivals.Click 
+	local script = Instance.new('LocalScript', FlowRivals)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(XSED_fake_script)()
+local function PIHTO_fake_script() -- FESpyDrone.Click 
+	local script = Instance.new('LocalScript', FESpyDrone)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(PIHTO_fake_script)()
+local function OLQJ_fake_script() -- FreeCam.Click 
+	local script = Instance.new('LocalScript', FreeCam)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(OLQJ_fake_script)()
+local function APTA_fake_script() -- FeBtools.Click 
+	local script = Instance.new('LocalScript', FeBtools)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(APTA_fake_script)()
+local function TOJK_fake_script() -- Sirius.Click 
+	local script = Instance.new('LocalScript', Sirius)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(TOJK_fake_script)()
+local function IJAZ_fake_script() -- TBOJujutsuShenanigans.Click 
+	local script = Instance.new('LocalScript', TBOJujutsuShenanigans)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(IJAZ_fake_script)()
+local function QWSBQ_fake_script() -- ImpHubX.Click 
+	local script = Instance.new('LocalScript', ImpHubX)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(QWSBQ_fake_script)()
+local function AAQTS_fake_script() -- RageSploit.Click 
+	local script = Instance.new('LocalScript', RageSploit)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(AAQTS_fake_script)()
+local function QRAGJRM_fake_script() -- Adoptmescript.Click 
+	local script = Instance.new('LocalScript', Adoptmescript)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(QRAGJRM_fake_script)()
+local function CZVV_fake_script() -- StreeHub.Click 
+	local script = Instance.new('LocalScript', StreeHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(CZVV_fake_script)()
+local function STSP_fake_script() -- PoopHub.Click 
+	local script = Instance.new('LocalScript', PoopHub)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(STSP_fake_script)()
+local function QBIWDN_fake_script() -- Voidware.Click 
+	local script = Instance.new('LocalScript', Voidware)
+
+	local textButton = script.Parent
+	if textButton:IsA("TextButton") then
+		local originalSize = textButton.Size
+		local originalPosition = textButton.Position
+		local function animateButton()
+			local tweenService = game:GetService("TweenService")
+			local tweenInfo = TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local newScaleX = originalSize.X.Scale * 0.9
+			local newScaleY = originalSize.Y.Scale * 0.9
+			local newOffsetX = originalSize.X.Offset * 0.9
+			local newOffsetY = originalSize.Y.Offset * 0.9
+			local newPositionX = originalPosition.X.Scale + (originalSize.X.Scale - newScaleX) / 2
+			local newPositionY = originalPosition.Y.Scale + (originalSize.Y.Scale - newScaleY) / 2
+			local newOffsetPositionX = originalPosition.X.Offset + (originalSize.X.Offset - newOffsetX) / 2
+			local newOffsetPositionY = originalPosition.Y.Offset + (originalSize.Y.Offset - newOffsetY) / 2
+			local goalShrink = {
+				Size = UDim2.new(newScaleX, newOffsetX, newScaleY, newOffsetY),
+				Position = UDim2.new(newPositionX, newOffsetPositionX, newPositionY, newOffsetPositionY)
+			}
+			local tweenShrink = tweenService:Create(textButton, tweenInfo, goalShrink)
+			tweenShrink:Play()
+			tweenShrink.Completed:Wait()
+			local goalGrow = {
+				Size = originalSize,
+				Position = originalPosition
+			}
+			local tweenGrow = tweenService:Create(textButton, tweenInfo, goalGrow)
+			tweenGrow:Play()
+		end
+		textButton.MouseButton1Click:Connect(function()
+			animateButton()
+		end)
+	else
+		warn("Button not found or not a TextButton")
+	end
+	
+end
+coroutine.wrap(QBIWDN_fake_script)()
+--// all buttons function from here, This is original not fake so if the scripts dont match, its a fake!
+
+-- Arsenal
+Tbaohub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/tbao143/thaibao/main/TbaoHubArsenal"))()
+end)
+
+FELIPEHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/FELIPEHUB1/Felipehub-scripts/refs/heads/main/Arsenal"))()
+end)
+
+UntitledArsenalScript.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/FELIPEHUB1/Felipehub-scripts/refs/heads/main/Arsenal"))()
+end)
+
+-- Blox Fruits
+MinGamingHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/Basicallyy/Basicallyy/main/MinPay.lua"))()
+end)
+
+SpeedHubX.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+end)
+
+MatsuneHubV1.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://rawscripts.net/raw/Blox-Fruits-matsune-Hub-keyless-15806"))()
+end)
+
+RedzHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/REDzHUB/BloxFruits/main/redz9999"))()
+end)
+
+-- R15 Animations
+BackFlip.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://pastebin.com/raw/YdnhLtkv"))()
+end)
+
+ZombieRun.MouseButton1Down:Connect(function()
+	ucanchangethisifuwantlelelelele =
+		game:GetService("RunService").Stepped:Connect(function()
+			game.Players.LocalPlayer.Character.Animate.run.RunAnim.AnimationId = "http://www.roblox.com/asset/?id=616163682"
+		end)
+end)
+
+SystemBroken.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://rawscripts.net/raw/Ragdoll-Engine-BEST-SCRIPT-WORKING-SystemBroken-7544"))()
+end)
+
+AFEM.MouseButton1Down:Connect(function()
+	local src = ""
+	local CoreGui = game:GetService("StarterGui")
+
+	pcall(function() 
+		src = game:HttpGet("https://yarhm.mhi.im/scr?channel=afemmax", false)
+	end)
+
+	if src == "" then
+		CoreGui:SetCore("SendNotification", {
+			Title = "YARHM Outage";
+			Text = "YARHM Online unavailable, using fallback.";
+			Duration = 5;
+		})
+		src = game:HttpGet("https://raw.githubusercontent.com/Joystickplays/AFEM/refs/heads/main/max/afemmax.lua", false)
+	end
+
+	loadstring(src)()
+end)
+
+-- Infinite Yield
+InfiniteYield.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet(('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'),true))()
+end)
+
+-- Rivals
+YabujinHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet('https://pastefy.app/7wVhe3Ef/raw'))()
+end)
+
+NullzenHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet('https://raw.githubusercontent.com/axleoislost/NullZen/main/Scp-Roleplay'))()
+	print("key is catfood.")
+end)
+
+Z3USHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet(('https://raw.githubusercontent.com/blackowl1231/ZYPHERION/refs/heads/main/main.lua')))()
+end)
+
+FlowRivals.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/5946add9ab91f1e04cb005346a8b1968.lua"))()
+end)
+
+-- Universal
+FESpyDrone.MouseButton1Down:Connect(function()
+	propspeed = 10
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ilikeices/script/refs/heads/main/spydrone.luau"))()
+end)
+
+FreeCam.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet('https://raw.githubusercontent.com/ScpGuest666/Random-Roblox-script/refs/heads/main/Roblox%20freecam%20script'))()
+end)
+
+FeBtools.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://pastebin.com/raw/TuucJrJa"))()
+end)
+
+Sirius.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://pastebin.com/raw/WKF1nvwp"))()
+end)
+
+-- JJS
+TBOJujutsuShenanigans.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptsomega/jujutsu-shenanigans/refs/heads/main/tbo"))()
+end)
+
+ImpHubX.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/34824c86db1eba5e5e39c7c2d6d7fdfe.lua"))()
+end)
+
+-- Adopt Me
+RageSploit.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://duskandshine.xyz/raw/Dusk&Shine"))()
+end)
+
+Adoptmescript.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/Pablo0P-87/AdoptMe/main/SugarFest"))()
+end)
+
+-- Fish It
+StreeHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/36a1d4513a0ce188"))()
+end)
+
+PoopHub.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/36a1d4513a0ce188"))()
+end)
+
+-- 99 Nights
+Voidware.MouseButton1Down:Connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/Voidware/Voidware/main/loader.lua"))()
+end)
+
+wait((0.3))
+local TextChatService = game:GetService("TextChatService")
+local channel = TextChatService:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+channel:SendAsync("Loaded Ghxst! Keybind- LeftCtrl")
+wait((0.6))
+channel:SendAsync("Naoya_Dev")
